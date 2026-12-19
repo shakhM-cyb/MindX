@@ -6,8 +6,7 @@ Telefon va kompyuterda ilova sifatida o'rnatiladi, internetsiz ishlaydi.
 ## Fayllar
 - `index.html` — o'yinlarning o'zi
 - `manifest.webmanifest`, `sw.js`, `*.png` — o'rnatish va internetsiz ishlash uchun
-- `sudoku.cpp` — C++ konsol varianti (Dasturlash 1 topshirig'i)
-
+  
 ## O'rnatish
 - Android (Chrome): menyu, keyin "Ilovani o'rnatish"
 - iPhone (Safari): "Ulashish", keyin "Bosh ekranga qo'shish"
@@ -18,6 +17,3 @@ Telefon va kompyuterda ilova sifatida o'rnatiladi, internetsiz ishlaydi.
 - Natijalar brauzerda saqlanadi
 - Ovoz effektlari, qor, shimoliy chiroq
 
-## C++ varianti
-    g++ -std=c++17 sudoku.cpp -o sudoku
-    ./sudoku

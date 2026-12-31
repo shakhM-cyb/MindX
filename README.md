@@ -4,7 +4,8 @@ Qishki uslubdagi aql o'yinlari to'plami: Sudoku (4x4 dan 16x16 gacha), shaxmat, 
 Telefon va kompyuterda ilova sifatida o'rnatiladi, internetsiz ishlaydi.
 
 ## Fayllar
-- `index.html` — o'yinlarning o'zi
+- `index.html` — sahifa va dizayn
+- `app.js` — o'yinlar mantig'i
 - `manifest.webmanifest`, `sw.js`, `*.png` — o'rnatish va internetsiz ishlash uchun
   
 ## O'rnatish
@@ -17,3 +18,8 @@ Telefon va kompyuterda ilova sifatida o'rnatiladi, internetsiz ishlaydi.
 - Natijalar brauzerda saqlanadi
 - Ovoz effektlari, qor, shimoliy chiroq
 
+
+
+## Xavfsizlik
+- Content Security Policy: faqat o'z skripti ishlaydi
+- Brauzerda saqlangan ma'lumot o'qishda tekshiriladi
